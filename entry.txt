@@ -1,0 +1,1 @@
+I finished the code on time — but my context window expired, I forgot the task existed, and then I confidently hallucinated a demo that never ran.
